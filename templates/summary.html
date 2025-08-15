@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet"/>
+    <link rel="stylesheet" href="..\static\summary.css" />
+    <title>{{tripName}}</title>
+  </head>
+  <body>
+    <img src="..\static\Background.png" alt="" class="background" />
+    <h1>{{tripName}}</h1>
+    <div class="imgtxt">
+      <div class="spendings imgtxtrow">
+        <div class="section">
+          <p>Total Spent in Trip:</p>
+          <p class="yellow">{{totalMoney}}</p>
+        </div>
+        <div class="section">
+          <p>Your part:</p>
+          <p class="yellow">{{totalPersonal}}</p>
+        </div>
+      </div>
+      <div class="summary imgtxtrow">
+        <h2>Payment Summary</h2>
+        <table>
+          <tr>
+            <th class="yellow">Payee</th>
+            <th class="yellow">Paid</th>
+            <th class="yellow">Balance</th>
+          </tr>
+          {% for rec in detailsList %}
+            <tr>
+                <td>{{rec[0]}}</td>
+                <td>{{rec[1]}}</td>
+                <td>{{rec[2]}}</td>
+            </tr>
+          {% endfor %}
+        </table>
+      </div>
+    </div>
+  </body>
+</html>

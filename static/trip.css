@@ -1,0 +1,136 @@
+body {
+  background: #181333;
+  margin: 0;
+  padding: 0;
+  color: white;
+  font-family: 'Poppins';
+}
+
+.imgtxt{
+  display: flex;
+  justify-content: center;
+  align-items:center ;
+  padding: 2% 10%;;
+}
+
+.add{
+  display: flex;
+  justify-content: space-between;
+  align-items:center ;
+}
+
+.background {
+  position: absolute;
+  width: 100%;
+  height: 100vh;
+  pointer-events: none;
+  z-index: -1;
+  opacity: 0.5;
+}
+
+.main {
+  padding-top: 100px;
+  display: flex;
+  justify-content: space-between;
+}
+
+h1 {
+  font-weight: 800;
+  font-size: 80px;
+  line-height: 120px;
+  text-align: center;
+  margin: 0;
+  padding-top: 32px;
+}
+
+h2 {
+  font-weight: 300;
+  font-size: 30px;
+  text-align: center;
+  margin: 24px 0;
+}
+
+p {
+  font-weight: 300;
+  font-size: 28px;
+  line-height: 54px;
+  text-align: center;
+  margin: 12px 0;
+}
+
+.description {
+  font-weight: 300;
+  font-size: 32px;
+  line-height: 48px;
+  text-align: center;
+}
+
+.inputText, select {
+  background-color: transparent;
+  border: none;
+  width: 100%;
+  padding-top: 25px;
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 30px;
+  color: white;
+  opacity: 1;
+}
+
+select{
+  background-color: #201939;
+}
+
+.spends, .trip {
+  padding: 0 200px;
+  width: 100%;
+}
+
+.trip {
+  border-right: 3px solid #7B7B7B;
+  padding: 50px 25%;
+}
+
+.money {
+  border-right:2px solid white; ;
+}
+
+.purpose{
+  padding-left: 40px;
+}
+
+.addButton {
+  background: linear-gradient(180deg, #FFC632 0%, #ECCE34 100%);
+  border-radius: 16px;
+  border: none;
+  width: 106px;
+  height: 45px;
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 36px;
+  text-align: center;
+  color: #000000;
+}
+
+.summaryButton{
+  background: #7ba521;
+  border-radius: 16px;
+  width: 280px;
+  height: 80px;
+  font-weight: 400;
+  font-size: 42px;
+  line-height: 72px;
+  text-align: center;
+  color: #FFFFFF;
+  border: none;
+}
+
+.addButton:hover,.summaryButton:hover{
+  cursor: pointer;
+}
+
+hr {
+  width: 100%;
+  height: 0;
+  border: 1px solid white;
+}

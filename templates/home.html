@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="utf-8" />
+    <title>Home</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet"/>
+    <link rel="stylesheet" href="..\static\home.css" />
+  </head>
+  <body>
+    <img src="..\static\Background.png" alt="" class="background" />
+    <h1>Friend Spend.</h1>
+    <div class="imgtxt">
+      <div class="user">
+        <div class="imgtxtrow">
+          <img src="..\static\userIcon.png" style="width: 216px; opacity: 0.9;" />
+          <p>{{Name}}</p>
+          <p>{{Email}}</p>
+          <p>{{Phone}}</p>
+          <a class="edit" href="{{url_for('edituserhtml')}}">Edit Profile</a>
+        </div>
+      </div>
+
+      <div class="trips">
+        <a class="newtripButton" href="{{url_for('tripmakinghtml')}}"><span style="font-weight: 600">+</span> New Trip</a>
+        <h3 class="money">Previous Trips:</h3>
+        <ul>
+        {% for rec in tripNID %}
+          <li><a href="{{url_for('summary')}}?tripID={{rec[0]}}" class="prevTrips">{{rec[1]}}</a></li>
+        {% endfor %}
+      </ul>
+      </div>
+    </div>
+  </body>
+</html>

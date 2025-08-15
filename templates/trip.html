@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+  <meta charset="utf-8">
+  <title>{{tripName}}</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="..\static\trip.css">
+</head>
+
+<body>
+  <img src="..\static\Background.png" alt="" class="background">
+  <h1>{{tripName}}</h1>
+  <p class="description">{{tripDesc}}</p>
+  <div class="main">
+    <div class="trip">
+      <form class="" action="/trip" method="post">
+        <h2>Enter payee email and amount spent</h2>
+        <input type="hidden" name="tripID" value="{{tripID}}">
+        <select name="payee" id="payee">
+          {% for friend in friends %}
+          <option value="{{friend}}">{{friend}}</option>
+          {% endfor %}
+        </select>
+        <hr>
+        <div class="add">
+          <input type="text" name="money" value="" placeholder="Money" class="inputText money">
+          <br>
+          <input type="text" name="purpose" value="" placeholder="Purpose" class="inputText purpose">
+          <br>
+          <input type="submit" name="Add" value="+ Add" class="addButton">
+        </div>    
+        <hr>
+      </form>
+      <form class="" action="/summary" method="post">
+        <div class="imgtxt">
+          <input type="hidden" name="tripID" value="{{tripID}}">
+          <input type="submit" name="summaryTrip" value="Summary" class="summaryButton">
+        </div>
+      </form>
+      <br>
+      
+    </div>
+</body>
+
+</html>

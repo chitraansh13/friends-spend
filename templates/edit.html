@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet"/>
+    <link rel="stylesheet" type="text/css" href="..\static\edit.css" />
+    <title>{{currentuser}}</title>
+</head>
+<body>
+    <img src="..\static\Background.png" alt="" class="background">
+    <div class="box">
+        <div class="text">
+            <h1>Edit you details - {{currentuser}}</h1>
+            <form action="/edituser" method="post">
+                <input type="hidden" name="userid" value="{{userid}}"/>
+                <input type="text" name="newName" value="" placeholder="New name" class="inputText"/>
+                <hr>
+                <input type="password" name="oldPw" value="" placeholder="Old password" class="inputText"/>
+                <hr>
+                <input type="password" name="newPw" value="" placeholder="New password" class="inputText"/>
+                <hr>
+                <p class="error">{{error}}</p>
+                <div class="imgtxt">
+                    <input type="submit" id="1" name="action" value="Update" class="confirm">
+                    <input type="submit" id="2" name="action" value="Delete User" class="delete">
+                </div>
+        </div>
+    </div>
+</body>
+</html>

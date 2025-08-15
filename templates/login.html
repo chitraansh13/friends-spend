@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Authentication</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet"/>
+    <link rel="stylesheet" type="text/css" href="..\static\login.css" />
+  </head>
+
+  <body>
+    <img src="..\static\Background.png" alt="" />
+    <div class="box">
+      <div class="text">
+        <ul id="top-text">
+          <li>
+            <h1>Log in to your account</h1>
+          </li>
+        </ul>
+        <form action="/login" method="post">
+          <ul>
+            <li>
+              <input type="text" name="em" value="" placeholder="Email or Phone" class="inputText"/>
+            </li>
+            <hr />
+            <li>
+              <input type="password" name="pw" value="" placeholder="Password" class="inputText"/>
+            </li>
+            <hr />
+            <li class="imgtxt">
+              <input type="submit" id="1" name="action" value="Login" class="submitButton"/>
+              <input type="submit" id="2" name="action" value="About" class="aboutButton"/>
+            </li>
+            <br />
+            <li>
+              <a class="register" href="{{url_for('registration')}}">New? Register here.</a>
+            </li>
+            <p class="Error">{{Error}}</p>
+          </ul>
+        </form>
+      </div>
+    </div>
+  </body>
+</html>
